@@ -1,0 +1,7 @@
+route,date,time,passengers,bus_id,location
+R001,2025-10-01,08:00:00,45,BUS001,Central Station
+R001,2025-10-01,09:00:00,62,BUS002,Downtown
+R002,2025-10-01,08:30:00,38,BUS003,Airport Terminal
+R002,2025-10-01,09:30:00,55,BUS004,Shopping District
+R003,2025-10-01,08:15:00,41,BUS005,University Campus
+R003,2025-10-01,09:15:00,58,BUS006,Business Park
